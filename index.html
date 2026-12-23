@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj's Secret Investigation 😂</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#16002b,#540080,#ff267e);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: rgba(0,0,0,0.65);
+  padding: 28px 20px;
+  border-radius: 25px;
+  width: 100%;
+  max-width: 430px;
+  box-shadow: 0 0 25px #ff39bb;
+}
+
+h1 {
+  color: #ff8de1;
+}
+
+button {
+  background: #ff36a5;
+  border: none;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-size: 17px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a800ff;
+}
+
+#result {
+  font-size: 19px;
+  margin-top: 20px;
+  min-height: 90px;
+  line-height: 1.6;
+}
+
+.emoji {
+  font-size: 55px;
+  animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+  to { transform: translateY(-12px) rotate(8deg); }
+}
+
+.small {
+  color: #ffb5e8;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="emoji">🕵️‍♂️</div>
+
+<h1>RAJ'S SECRET FILE 😂</h1>
+
+<p>⚠️ Confidential Investigation ⚠️</p>
+
+<h2>Subject: Raj</h2>
+
+<p>Special Case: Jayashree ❤️🤣</p>
+
+<button onclick="investigate()">
+START INVESTIGATION 🔍
+</button>
+
+<div id="result">
+Raj, are you ready for the truth? 😈
+</div>
+
+</div>
+
+<script>
+
+let messages = [
+"🚨 ALERT! Raj's name and Jayashree's name detected!",
+"😂 Raj.exe has stopped working after hearing Jayashree!",
+"🕵️ Investigation says Raj is acting VERY suspicious!",
+"🤣 Breaking News: Raj is the CEO of overthinking!",
+"❤️ Jayashree's name detected. Raj's brain has disconnected!",
+"🚨 Raj, please explain yourself to the investigation team!",
+"😂 Even Google doesn't understand Raj's feelings!",
+"🏆 Congratulations Raj! You won the award for BEST DRAMA!"
+];
+
+let count = 0;
+
+function investigate() {
+
+let result = document.getElementById("result");
+
+if(count < messages.length) {
+result.innerHTML = messages[count];
+count++;
+} else {
+result.innerHTML =
+"🎉 CASE CLOSED! <br><br>" +
+"Raj, you have officially been caught! 😂<br>" +
+"Jayashree Investigation Department says: <br>" +
+"STOP ACTING INNOCENT! 🤣";
+}
+
+}
+
+</script>
+
+</body>
+</html>
